@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Life - B.A.M.M University</title>
+    <link rel="stylesheet" href="student-life.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Admissions for 2026-2027 are now open! <a href="admissions.html">Apply Now</a></p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html"><i class="fas fa-graduation-cap"></i> B.A.M.M University</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="faculty.html" class="nav-link">Faculty</a>
+                <a href="departments.html" class="nav-link">Departments</a>
+                <a href="student-life.html" class="nav-link active">Student Life</a>
+                <a href="admissions.html" class="nav-link">Admissions</a>
+                <a href="login.html" class="nav-link login-btn">Login</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Student Life Header -->
+    <section class="student-life-header">
+        <div class="container">
+            <h1>Student Life</h1>
+            <p>Experience the vibrant campus life that goes beyond the classroom</p>
+        </div>
+    </section>
+
+    <!-- Student Life Navigation -->
+    <section class="student-life-nav">
+        <div class="container">
+            <div class="student-life-tabs">
+                <button class="sl-tab-btn active" data-tab="clubs">Clubs & Societies</button>
+                <button class="sl-tab-btn" data-tab="achievements">Achievements</button>
+                <button class="sl-tab-btn" data-tab="fests">Fests & Events</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Life Content -->
+    <section class="student-life-content">
+        <div class="container">
+            <!-- Clubs & Societies Section -->
+            <div class="sl-tab-content active" id="clubs">
+                <div class="sl-header">
+                    <h2>Clubs & Societies</h2>
+                    <p>Join our diverse range of student-led organizations to pursue your passions and develop new skills</p>
+                </div>
+
+                <div class="clubs-categories">
+                    <div class="category">
+                        <h3>Academic Clubs</h3>
+                        <div class="clubs-grid">
+                            <div class="club-card">
+                                <div class="club-icon">
+                                    <i class="fas fa-atom"></i>
+                                </div>
+                                <h4>Science Society</h4>
+                                <p>For students passionate about scientific exploration and discovery.</p>
+                                <span class="club-members">250+ members</span>
+                            </div>
+                            <div class="club-card">
+                                <div class="club-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h4>Business Club</h4>
+                                <p>Networking and skill development for future business leaders.</p>
+                                <span class="club-members">180+ members</span>
+                            </div>
+                            <div class="club-card">
+                                <div class="club-icon">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <h4>Literary Society</h4>
+                                <p>For writers, poets, and literature enthusiasts.</p>
+                                <span class="club-members">120+ members</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category">
+                        <h3>Cultural Clubs</h3>
+                        <div class="clubs-grid">
+                            <div class="club-card">
+                                <div class="club-icon">
+                                    <i class="fas fa-music"></i>
+                                </div>
+                                <h4>Music Club</h4>
+                                <p>For musicians and music lovers of all genres and instruments.</p>
+                                <span class="club-members">90+ members</span>
+                            </div>
+                            <div class="club-card">
+                                <div class="club-icon">
+                                    <i class="fas fa-theater-masks"></i>
+                                </div>
+                                <h4>Drama Society</h4>
+                                <p>Acting, directing, and stage production enthusiasts.</p>
+                                <span class="club-members">75+ members</span>
+                            </div>
+                            <div class="club-card">
+                                <div class="club-icon">
+                                    <i class="fas fa-paint-brush"></i>
+                                </div>
+                                <h4>Art Club</h4>
+                                <p>Exploring various forms of visual arts and creative expression.</p>
+                                <span class="club-members">110+ members</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category">
+                        <h3>Sports Clubs</h3>
+                        <div class="clubs-grid">
+                            <div class="club-card">
+                                <div class="club-icon">
+                                    <i class="fas fa-basketball-ball"></i>
+                                </div>
+                                <h4>Basketball Team</h4>
+                                <p>Competitive and recreational basketball for all skill levels.</p>
+                                <span class="club-members">30+ members</span>
+                            </div>
+                            <div class="club-card">
+                                <div class="club-icon">
+                                    <i class="fas fa-futbol"></i>
+                                </div>
+                                <h4>Soccer Club</h4>
+                                <p>Join our football enthusiasts for matches and tournaments.</p>
+                                <span class="club-members">40+ members</span>
+                            </div>
+                            <div class="club-card">
+                                <div class="club-icon">
+                                    <i class="fas fa-running"></i>
+                                </div>
+                                <h4>Track & Field</h4>
+                                <p>For runners, jumpers, and throwers of all abilities.</p>
+                                <span class="club-members">25+ members</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievements Section -->
+            <div class="sl-tab-content" id="achievements">
+                <div class="sl-header">
+                    <h2>Student Achievements</h2>
+                    <p>Celebrating the outstanding accomplishments of our students in various fields</p>
+                </div>
+
+                <div class="achievements-container">
+                    <div class="achievement-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="academic">Academic</button>
+                        <button class="filter-btn" data-filter="sports">Sports</button>
+                        <button class="filter-btn" data-filter="arts">Arts</button>
+                        <button class="filter-btn" data-filter="research">Research</button>
+                    </div>
+
+                    <div class="achievements-grid">
+                        <div class="achievement-card" data-category="academic">
+                            <div class="achievement-date">Sept 15, 2023</div>
+                            <h3>National Mathematics Olympiad Winners</h3>
+                            <p>Our student team secured first place in the National Mathematics Olympiad, competing against 50+ universities.</p>
+                            <div class="achievement-students">
+                                <span>Team: Sarah Johnson, Michael Chen, David Brown</span>
+                            </div>
+                        </div>
+                        <div class="achievement-card" data-category="sports">
+                            <div class="achievement-date">Aug 28, 2024</div>
+                            <h3>Inter-University Cricket Championship</h3>
+                            <p>Our cricket team won the regional championship, maintaining an undefeated season.</p>
+                            <div class="achievement-students">
+                                <span>Team: B.A.M.M University Challengers</span>
+                            </div>
+                        </div>
+                        <div class="achievement-card" data-category="research">
+                            <div class="achievement-date">Jul 10, 2024</div>
+                            <h3>Young Scientist Award</h3>
+                            <p>Physics student Emma Wilson received the National Young Scientist Award for her research in renewable energy.</p>
+                            <div class="achievement-students">
+                                <span>Emma Wilson, Physics Department</span>
+                            </div>
+                        </div>
+                        <div class="achievement-card" data-category="arts">
+                            <div class="achievement-date">Jun 22, 2025</div>
+                            <h3>National Art Exhibition First Prize</h3>
+                            <p>Fine Arts student James Anderson won first prize at the National Student Art Exhibition.</p>
+                            <div class="achievement-students">
+                                <span>James Anderson, Fine Arts Department</span>
+                            </div>
+                        </div>
+                        <div class="achievement-card" data-category="academic">
+                            <div class="achievement-date">May 15, 2023</div>
+                            <h3>Debate Championship</h3>
+                            <p>Our debate team won the National Inter-University Debate Championship for the third consecutive year.</p>
+                            <div class="achievement-students">
+                                <span>Team: Jessica Lee, Robert Kim, Maria Garcia</span>
+                            </div>
+                        </div>
+                        <div class="achievement-card" data-category="research">
+                            <div class="achievement-date">Apr 5, 2023</div>
+                            <h3>Innovation Grant Award</h3>
+                            <p>Computer Science students received a $50,000 grant for developing an AI-based healthcare solution.</p>
+                            <div class="achievement-students">
+                                <span>Team: Tech Innovators Club</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fests & Events Section -->
+            <div class="sl-tab-content" id="fests">
+                <div class="sl-header">
+                    <h2>Fests & Events</h2>
+                    <p>Experience the vibrant calendar of events that make campus life memorable</p>
+                </div>
+
+                <div class="events-container">
+                    <div class="events-calendar">
+                        <h3>Annual Events Calendar</h3>
+                        <div class="calendar">
+                            <div class="month">
+                                <h4>January</h4>
+                                <div class="event-item">
+                                    <div class="event-date">Jan 15-20</div>
+                                    <div class="event-details">
+                                        <h5>Winter Cultural Fest</h5>
+                                        <p>Celebration of diverse cultures with performances, food, and art exhibitions</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="month">
+                                <h4>February</h4>
+                                <div class="event-item">
+                                    <div class="event-date">Feb 10-12</div>
+                                    <div class="event-details">
+                                        <h5>Science Symposium</h5>
+                                        <p>Showcasing student research projects and innovations</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="month">
+                                <h4>March</h4>
+                                <div class="event-item">
+                                    <div class="event-date">Mar 15-18</div>
+                                    <div class="event-details">
+                                        <h5>Sports Week</h5>
+                                        <p>Inter-departmental competitions and athletic events</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="month">
+                                <h4>April</h4>
+                                <div class="event-item">
+                                    <div class="event-date">Apr 5-7</div>
+                                    <div class="event-details">
+                                        <h5>Literary Festival</h5>
+                                        <p>Author talks, poetry slams, and writing workshops</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="month">
+                                <h4>September</h4>
+                                <div class="event-item">
+                                    <div class="event-date">Sep 10-15</div>
+                                    <div class="event-details">
+                                        <h5>Freshers' Week</h5>
+                                        <p>Welcome events for new students</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="month">
+                                <h4>October</h4>
+                                <div class="event-item">
+                                    <div class="event-date">Oct 20-22</div>
+                                    <div class="event-details">
+                                        <h5>Tech Fest</h5>
+                                        <p>Hackathons, coding competitions, and tech workshops</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="month">
+                                <h4>November</h4>
+                                <div class="event-item">
+                                    <div class="event-date">Nov 15-18</div>
+                                    <div class="event-details">
+                                        <h5>Annual College Festival</h5>
+                                        <p>The biggest event of the year with performances, competitions, and celebrity guests</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="month">
+                                <h4>December</h4>
+                                <div class="event-item">
+                                    <div class="event-date">Dec 13</div>
+                                    <div class="event-details">
+                                        <h5>Winter Formal</h5>
+                                        <p>Annual dinner and dance event</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="featured-event">
+                        <h3>Featured Event: Annual College Festival</h3>
+                        <div class="featured-event-content">
+                            <div class="event-image">
+                                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="College Festival">
+                            </div>
+                            <div class="event-info">
+                                <div class="event-date-badge">
+                                    <span class="month">NOV</span>
+                                    <span class="day">15-18</span>
+                                </div>
+                                <div class="event-description">
+                                    <p>Our Annual College Festival is the highlight of the academic year, featuring:</p>
+                                    <ul>
+                                        <li>Music concerts and performances</li>
+                                        <li>Dance competitions</li>
+                                        <li>Art and photography exhibitions</li>
+                                        <li>Food festival with diverse cuisines</li>
+                                        <li>Sports competitions</li>
+                                        <li>Guest lectures and workshops</li>
+                                    </ul>
+                                    <p>All students are encouraged to participate and showcase their talents!</p>
+                                </div>
+                                <button class="register-event-btn">Register for Events</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>B.A.M.M University</h3>
+                    <p>Excellence in Education Since 2005</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="faculty.html">Faculty</a></li>
+                        <li><a href="departments.html">Departments</a></li>
+                        <li><a href="student-life.html">Student Life</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Library</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Campus Map</a></li>
+                        <li><a href="#">Alumni</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Desk</a></li>
+                        <li><a href="#">IT Support</a></li>
+                        <li><a href="#">Student Services</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 B.A.M.M University. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="student-life.js"></script>
+</body>
+</html>

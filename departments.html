@@ -1,0 +1,409 @@
+<!DOCTYPE 
+html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments - B.A.M.M University</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="departments.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Admissions for 2026-2027 are now open! <a href="admissions.html">Apply Now</a></p>
+    </div>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html"><i class="fas fa-graduation-cap"></i> B.A.M.M University</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="faculty.html" class="nav-link">Faculty</a>
+                <a href="departments.html" class="nav-link active">Departments</a>
+                <a href="student-life.html" class="nav-link">Student Life</a>
+                <a href="admissions.html" class="nav-link">Admissions</a>
+                <a href="login.html" class="nav-link login-btn">Login</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    <!-- Departments Header -->
+    <section class="departments-header">
+        <div class="container">
+            <h1>Academic Departments</h1>
+            <p>Explore our diverse range of programs designed to shape the leaders of tomorrow</p>
+        </div>
+    </section>
+    <!-- Departments Navigation -->
+    <section class="departments-nav">
+        <div class="container">
+            <div class="departments-tabs">
+                <button class="dept-tab-btn active" data-tab="sciences">Sciences</button>
+                <button class="dept-tab-btn" data-tab="commerce">Commerce</button>
+                <button class="dept-tab-btn" data-tab="arts">Arts</button>
+            </div>
+        </div>
+    </section>
+    <!-- Departments Content -->
+    <section class="departments-content">
+        <div class="container">
+            <!-- Sciences Department -->
+            <div class="dept-tab-content active" id="sciences">
+                <div class="dept-header">
+                    <h2>Faculty of Sciences</h2>
+                    <p>Advancing knowledge through research and innovation in scientific disciplines</p>
+                </div>
+                <!-- Bachelor Programs -->
+                <div class="programs-section">
+                    <h3>Bachelor Programs</h3>
+                    <div class="programs-grid">
+                        <div class="program-card" data-program="bsc-physics">
+                            <div class="program-icon">
+                                <i class="fas fa-atom"></i>
+                            </div>
+                            <h4>Physics</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="bsc-chemistry">
+                            <div class="program-icon">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <h4>Chemistry</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="bsc-biology">
+                            <div class="program-icon">
+                                <i class="fas fa-dna"></i>
+                            </div>
+                            <h4>Biology</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="bsc-mathematics">
+                            <div class="program-icon">
+                                <i class="fas fa-square-root-alt"></i>
+                            </div>
+                            <h4>Mathematics</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="bsc-computer">
+                            <div class="program-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h4>Computer Science</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Master Programs -->
+                <div class="programs-section">
+                    <h3>Master Programs</h3>
+                    <div class="programs-grid">
+                        <div class="program-card" data-program="msc-physics">
+                            <div class="program-icon">
+                                <i class="fas fa-atom"></i>
+                            </div>
+                            <h4>M.Sc. Physics</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="msc-chemistry">
+                            <div class="program-icon">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <h4>M.Sc. Chemistry</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="msc-biology">
+                            <div class="program-icon">
+                                <i class="fas fa-dna"></i>
+                            </div>
+                            <h4>M.Sc. Biology</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="mtech-cs">
+                            <div class="program-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h4>M.Tech Computer Science</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Commerce Department -->
+            <div class="dept-tab-content" id="commerce">
+                <div class="dept-header">
+                    <h2>Faculty of Commerce</h2>
+                    <p>Developing business leaders with ethical values and global perspective</p>
+                </div>
+                <!-- Bachelor Programs -->
+                <div class="programs-section">
+                    <h3>Bachelor Programs</h3>
+                    <div class="programs-grid">
+                        <div class="program-card" data-program="bcom">
+                            <div class="program-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>B.Com</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="bcom-hons">
+                            <div class="program-icon">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <h4>B.Com (Hons)</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="bba">
+                            <div class="program-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h4>BBA</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="baf">
+                            <div class="program-icon">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                            </div>
+                            <h4>BAF</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Master Programs -->
+                <div class="programs-section">
+                    <h3>Master Programs</h3>
+                    <div class="programs-grid">
+                        <div class="program-card" data-program="mcom">
+                            <div class="program-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>M.Com</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="mba">
+                            <div class="program-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h4>MBA</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="mfin">
+                            <div class="program-icon">
+                                <i class="fas fa-coins"></i>
+                            </div>
+                            <h4>M.Fin</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Arts Department -->
+            <div class="dept-tab-content" id="arts">
+                <div class="dept-header">
+                    <h2>Faculty of Arts</h2>
+                    <p>Fostering creativity, critical thinking, and cultural understanding</p>
+                </div>
+                <!-- Bachelor Programs -->
+                <div class="programs-section">
+                    <h3>Bachelor Programs</h3>
+                    <div class="programs-grid">
+                        <div class="program-card" data-program="ba-english">
+                            <div class="program-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <h4>BA English</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="ba-history">
+                            <div class="program-icon">
+                                <i class="fas fa-monument"></i>
+                            </div>
+                            <h4>BA History</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="ba-psychology">
+                            <div class="program-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>BA Psychology</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="ba-sociology">
+                            <div class="program-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4>BA Sociology</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="ba-economics">
+                            <div class="program-icon">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <h4>BA Economics</h4>
+                            <p>Duration: 3 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Master Programs -->
+                <div class="programs-section">
+                    <h3>Master Programs</h3>
+                    <div class="programs-grid">
+                        <div class="program-card" data-program="ma-english">
+                            <div class="program-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <h4>MA English</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="ma-history">
+                            <div class="program-icon">
+                                <i class="fas fa-monument"></i>
+                            </div>
+                            <h4>MA History</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="ma-psychology">
+                            <div class="program-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>MA Psychology</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                        <div class="program-card" data-program="ma-sociology">
+                            <div class="program-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4>MA Sociology</h4>
+                            <p>Duration: 2 years</p>
+                            <button class="program-details-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Program Details Modal -->
+    <div class="modal" id="program-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-program-title">Program Title</h2>
+                <p id="modal-program-dept">Department</p>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h3>Program Description</h3>
+                    <p id="modal-program-desc">Program description will appear here.</p>
+                </div>
+                <div class="modal-section">
+                    <h3>Curriculum Plan</h3>
+                    <div id="modal-curriculum">
+                        <p>Curriculum details will appear here.</p>
+                    </div>
+                </div>
+                <div class="modal-section">
+                    <h3>Career Opportunities</h3>
+                    <ul id="modal-careers">
+                        <li>Career opportunities will appear here</li>
+                    </ul>
+                </div>
+                <div class="modal-section">
+                    <h3>Grading System</h3>
+                    <div class="grading-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Grade</th>
+                                    <th>Score Range</th>
+                                    <th>Points</th>
+                                </tr>
+                            </thead>
+                            <tbody id="modal-grading">
+                                <tr>
+                                    <td>A+</td>
+                                    <td>90-100%</td>
+                                    <td>4.0</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>B.A.M.M University</h3>
+                    <p>Excellence in Education Since 2005</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="faculty.html">Faculty</a></li>
+                        <li><a href="departments.html">Departments</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Library</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Campus Map</a></li>
+                        <li><a href="#">Alumni</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Desk</a></li>
+                        <li><a href="#">IT Support</a></li>
+                        <li><a href="#">Student Services</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 B.A.M.M University. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="departments.js"></script>
+</body>
+</html>

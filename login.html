@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - B.A.M.M University</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Admissions for 2026-2027 are now open! <a href="admissions.html">Apply Now</a></p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html"><i class="fas fa-graduation-cap"></i> B.A.M.M University</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="faculty.html" class="nav-link">Faculty</a>
+                <a href="departments.html" class="nav-link">Departments</a>
+                <a href="student-life.html" class="nav-link">Student Life</a>
+                <a href="admissions.html" class="nav-link">Admissions</a>
+                <a href="login.html" class="nav-link active login-btn">Login</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Header -->
+    <section class="login-header">
+        <div class="container">
+            <h1>Login Portal</h1>
+            <p>Access your student or staff account</p>
+        </div>
+    </section>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="container">
+            <div class="login-container">
+                <div class="login-tabs">
+                    <button class="login-tab-btn active" data-tab="student">Student Login</button>
+                    <button class="login-tab-btn" data-tab="staff">Staff Login</button>
+                </div>
+
+                <!-- Student Login Form -->
+                <div class="login-content active" id="student">
+                    <div class="login-form">
+                        <form id="student-login-form">
+                            <div class="form-group">
+                                <label for="student-id">Student ID</label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-user"></i>
+                                    <input type="text" id="student-id" name="student-id" placeholder="Enter your student ID" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="student-password">Password</label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-lock"></i>
+                                    <input type="password" id="student-password" name="password" placeholder="Enter your password" required>
+                                    <button type="button" class="toggle-password" id="toggle-student-password">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="form-options">
+                                <div class="remember-me">
+                                    <input type="checkbox" id="student-remember" name="remember">
+                                    <label for="student-remember">Remember me</label>
+                                </div>
+                                <a href="#" class="forgot-password">Forgot Password?</a>
+                            </div>
+                            <button type="submit" class="btn-login">Login</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Staff Login Form -->
+                <div class="login-content" id="staff">
+                    <div class="login-form">
+                        <form id="staff-login-form">
+                            <div class="form-group">
+                                <label for="staff-id">Staff ID</label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-user-tie"></i>
+                                    <input type="text" id="staff-id" name="staff-id" placeholder="Enter your staff ID" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="staff-password">Password</label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-lock"></i>
+                                    <input type="password" id="staff-password" name="password" placeholder="Enter your password" required>
+                                    <button type="button" class="toggle-password" id="toggle-staff-password">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="form-options">
+                                <div class="remember-me">
+                                    <input type="checkbox" id="staff-remember" name="remember">
+                                    <label for="staff-remember">Remember me</label>
+                                </div>
+                                <a href="#" class="forgot-password">Forgot Password?</a>
+                            </div>
+                            <button type="submit" class="btn-login">Login</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="login-help">
+                    <p>Need help accessing your account? <a href="#">Contact IT Support</a></p>
+                    <p>New student? <a href="admissions.html">Create your account here</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Notice -->
+    <section class="security-notice">
+        <div class="container">
+            <div class="security-content">
+                <div class="security-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="security-text">
+                    <h3>Security Notice</h3>
+                    <p>For your security, please ensure you are logging in from a trusted device and network. Always log out after completing your session, especially when using shared computers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>B.A.M.M University</h3>
+                    <p>Excellence in Education Since 1950</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="faculty.html">Faculty</a></li>
+                        <li><a href="departments.html">Departments</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Library</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Campus Map</a></li>
+                        <li><a href="#">Alumni</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Desk</a></li>
+                        <li><a href="#">IT Support</a></li>
+                        <li><a href="#">Student Services</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 B.A.M.M University. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="login.js"></script>
+</body>
+</html>

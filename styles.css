@@ -1,0 +1,502 @@
+/* BODY & GENERAL COLORS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #2d3748;
+    scroll-behavior: smooth;
+    background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ANNOUNCEMENT BAR */
+.announcement-bar {
+    background: #4299e1; /* Using the accent color from admissions page */
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+.announcement-bar a {
+    color: white;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    background: rgba(255,255,255,0.95);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.nav-logo a {
+    text-decoration: none;
+    color: #1a365d; /* Using primary color from admissions page */
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+.nav-logo i {
+    margin-right: 10px;
+}
+.nav-menu {
+    display: flex;
+    gap: 15px;
+}
+.nav-link {
+    text-decoration: none;
+    color: #2d3748;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: color 0.3s ease, background 0.3s ease;
+    font-weight: 500;
+}
+.nav-link:hover, .nav-link.active {
+    color: #fff;
+    background: #1a365d; /* Using primary color from admissions page */
+}
+.login-btn {
+    background: #4299e1; /* Using accent color from admissions page */
+    color: white !important;
+}
+.login-btn:hover {
+    background: #3182ce !important; /* Darker shade of accent color */
+}
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: #2d3748;
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background-image: url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    margin-top: 50px;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    z-index: 1;
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+}
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.btn-primary, .btn-secondary {
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+.btn-primary {
+    background: #4299e1; /* Using accent color from admissions page */
+    color: white;
+}
+.btn-primary:hover {
+    background: #3182ce; /* Darker shade of accent color */
+    transform: translateY(-2px);
+}
+.btn-secondary {
+    background: rgba(255,255,255,0.9);
+    color: #1a365d; /* Using primary color from admissions page */
+    border: 2px solid white;
+}
+.btn-secondary:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+/* ABOUT SECTION */
+.about-section {
+    background: #fff;
+    padding: 80px 0;
+}
+.about-section h2 {
+    color: #1a365d; /* Using primary color from admissions page */
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: 2.5rem;
+}
+.about-content {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+.about-text p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #4a5568; /* Using text-light color from admissions page */
+}
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+.stat {
+    flex: 1;
+    text-align: center;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 120px;
+}
+.stat h3 {
+    font-size: 2.5rem;
+    color: #1a365d; /* Using primary color from admissions page */
+    margin-bottom: 5px;
+}
+.stat p {
+    font-size: 1rem;
+    margin: 0;
+    color: #4a5568; /* Using text-light color from admissions page */
+}
+
+/* NEWS SECTION */
+.news-section {
+    padding: 80px 0;
+    background: #4299e1;
+}
+.news-section h2 {
+    color: #1a365d; /* Using primary color from admissions page */
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: 2.5rem;
+}
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+.news-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.news-date {
+    color: #4299e1; /* Using accent color from admissions page */
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.news-card h3 {
+    color: #1a365d; /* Using primary color from admissions page */
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+.news-card p {
+    margin-bottom: 15px;
+    color: #4a5568; /* Using text-light color from admissions page */
+}
+.read-more {
+    color: #1a365d; /* Using primary color from admissions page */
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+}
+.read-more:hover {
+    color: #4299e1; /* Using accent color from admissions page */
+    text-decoration: underline;
+}
+
+/*ALUMNI SECTION*/
+
+.alumni-section {
+    padding: 80px 0;
+    background: #f9f9f9;
+}
+
+.alumni-section h2 {
+    color: #1a365d;
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.alumni-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.alumni-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.alumni-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.alumni-img img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.alumni-info {
+    padding: 20px;
+}
+
+.alumni-info h3 {
+    font-size: 1.3rem;
+    margin: 0 0 10px;
+    color: #1a365d;
+}
+
+.alumni-role {
+    font-size: 1rem;
+    color: #4a5568;
+    margin-bottom: 15px;
+}
+
+.alumni-contact p {
+    font-size: 0.9rem;
+    color: #4a5568;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.alumni-contact i {
+    color: #4299e1;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    background: #fff;
+    padding: 80px 0;
+}
+.contact-section h2 {
+    color: #1a365d; /* Using primary color from admissions page */
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: 2.5rem;
+}
+.contact-content {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.contact-info, .contact-form {
+    flex: 1;
+    min-width: 300px;
+}
+.contact-info h3, .contact-form h3 {
+    color: #1a365d; /* Using primary color from admissions page */
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+.contact-item i {
+    margin-right: 15px;
+    color: #4299e1; /* Using accent color from admissions page */
+    font-size: 1.2rem;
+    margin-top: 3px;
+}
+.contact-item p {
+    margin: 0;
+    line-height: 1.6;
+    color: #4a5568; /* Using text-light color from admissions page */
+}
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: #1a365d; /* Using primary color from admissions page */
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.social-links a:hover {
+    background: #4299e1; /* Using accent color from admissions page */
+    transform: translateY(-3px);
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+}
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #4299e1; /* Using accent color from admissions page */
+    box-shadow: 0 0 0 2px rgba(66, 153, 225, 0.2);
+}
+
+/* FOOTER */
+.footer {
+    background: #1a365d; /* Using primary color from admissions page */
+    color: white;
+    padding: 50px 0 20px;
+}
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+.footer-section h3, .footer-section h4 {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+.footer-section ul {
+    list-style: none;
+}
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+.footer-section ul li a {
+    color: #cbd5e0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.footer-section ul li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* MEDIA QUERIES */
+@media screen and (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: white;
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        padding: 20px 0;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+    .nav-menu.active {
+        left: 0;
+    }
+    .nav-link {
+        margin: 10px 0;
+        display: block;
+    }
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .hero p {
+        font-size: 1.1rem;
+    }
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    .stats {
+        flex-direction: column;
+    }
+}
